@@ -1,0 +1,6 @@
+# Copiar a android/key.properties solo si se quiere firma propia (Play Store).
+# storeFile es relativo a android/app/ o absoluto; usar / en la ruta.
+storeFile=../app/release-key.jks
+storePassword=TU_PASSWORD
+keyAlias=rescate_cnt
+keyPassword=TU_PASSWORD
